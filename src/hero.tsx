@@ -1,12 +1,6 @@
-import React, { type ReactNode } from 'react';
-import { cn } from './lib/utils';
+import React from 'react';
 import { Tiles } from './tiles';
 import { motion } from 'framer-motion';
-import { 
-  Facebook, 
-  Instagram, 
-  Linkedin
-} from 'lucide-react';
 import ScrambleHover from './cuicui/other/text-animation/scramble-hover/scramble';
 import Contact from './components/Contact';
 import TechnicalSkills from './components/TechnicalSkills';
